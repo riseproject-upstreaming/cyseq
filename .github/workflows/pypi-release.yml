@@ -45,6 +45,10 @@ jobs:
                     build: "cp{310,311,312,313,314,315}-*"
                     CIBW_MANYLINUX_AARCH64_IMAGE: manylinux2014
 
+                  - os: ubuntu-24.04-riscv
+                    arch: riscv64
+                    build: "cp{310,311,312,313,314,315}-*"
+
                   - os: macos-latest
                     arch: universal2
                     build: "cp{310,311,312,313,314,315}-*"
